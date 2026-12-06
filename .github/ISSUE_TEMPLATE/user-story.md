@@ -1,10 +1,12 @@
 
 ---
+
 name: User Story
 about: Create a user story for the Agile Final Project
 title: ''
 labels: ''
 assignees: ''
+
 ---
 
 **As a** User
